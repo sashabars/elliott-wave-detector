@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+elliott_env/
+*.pkl
+wave_plot.png
